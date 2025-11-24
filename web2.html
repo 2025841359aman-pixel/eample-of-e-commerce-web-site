@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShopZone</title>
+  <link rel="stylesheet" href="web2.css">
+</head>
+<body>
+  <marquee>WELCOME TO THE SHOPZONE</marquee>
+  <header>
+    <h1>ShopZone</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="web2.1.html">Men</a></li>
+        <li><a href="web3.html">Women</a></li>
+        <li><a href="kid.html">Kids</a></li>
+        <li><a href="cart.html">cart</a></li>
+        <li><a href="login page.html">login page</a></li>
+      </ul>
+    </nav>
+  </header>
+  <img src="https://image1.jdomni.in/preview-theme/4/1/4/6bd33568-35fd-4f39-9c91-e1b146327024.jpeg" alt="">
+
+  <main>
+    <section class="product-grid" id="product-grid">
+      <!-- Products will be injected here by JavaScript -->
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ShopZone</p>
+  </footer>
+
+  <script>
+    const products = [
+  { name: "Stylish Shirt", price: "₹999", image:"https://imgcdn.carhartt.com/is/image/Carhartt/106167_076"},
+  { name: "Denim Jeans", price: "₹1499", image: "https://image.hm.com/assets/hm/fd/cc/fdcccf147a00998908092182221f963bf9adc380.jpg?imwidth=396" },
+  { name: "Leather Jacket", price: "₹2999", image: "https://m.media-amazon.com/images/I/51gDDjOp3rL.jpg" },
+  { name: "", price: "₹500", image: "https://m.media-amazon.com/images/I/51WF+1nbkqL._SX679_.jpg" } ,
+  // Add up to 20+ products here
+];
+
+const grid = document.getElementById("product-grid");
+
+products.forEach(product => {
+  const card = document.createElement("div");
+  card.className = "product-card";
+  card.innerHTML = `
+    <img src="${product.image}" alt="${product.name}">
+    <h2>${product.name}</h2>
+    <p>${product.price}</p>
+    <button>Add to Cart</button>
+  `;
+  grid.appendChild(card);
+}); 
+
+  </script>
+  <img src="https://image1.jdomni.in/preview-theme/4/1/4/6bd33568-35fd-4f39-9c91-e1b146327024.jpeg" alt="">
+  <img src="https://image1.jdomni.in/preview-theme/5/d/4/5d249bcd-f833-488d-a3b7-7d683c75f31d.jpeg" alt="">
+  <img src="" alt="">
+</body>
+</html>
